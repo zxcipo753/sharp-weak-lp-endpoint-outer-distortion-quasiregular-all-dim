@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the following release when using the verification code."
+title: "Sharp weak-L^{p_*} endpoint and operator-distance stability for outer-distortion quasiregular maps in all dimensions n ≥ 3"
+authors:
+  - given-names: Peiwei
+    family-names: Wu
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - given-names: Qian
+    family-names: Peng
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+version: "1.0.0"
+date-released: "2026-12-28"
+repository-code: "https://github.com/zxcipo753/sharp-weak-lp-endpoint-outer-distortion-quasiregular-all-dimensions"
+abstract: >-
+  The accompanying Python program checks rational identities, coefficient signs,
+  finite schedules and cutoff examples for the local weak endpoint and the
+  weighted operator-distance estimate under bounded outer distortion.
+keywords:
+  - quasiregular maps
+  - outer distortion
+  - higher integrability
+  - weak endpoint
+  - exact arithmetic

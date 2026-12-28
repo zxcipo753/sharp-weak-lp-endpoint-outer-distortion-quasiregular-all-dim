@@ -1,0 +1,33 @@
+{
+  "title": "Sharp weak-L^{p_*} endpoint and operator-distance stability for outer-distortion quasiregular maps in all dimensions n ≥ 3",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "publication_date": "2026-12-28",
+  "creators": [
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    },
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    }
+  ],
+  "description": "<p>For every dimension n ≥ 3 and outer distortion bound K > 1, we establish the local weak endpoint at p_* = nK/(K−1) and a weighted estimate for the first power of the operator distance from the extremal rotation orbit. No injectivity assumption is required. In odd dimensions n = 2k+1 ≥ 5, a mixed exterior product pairs projections at two different scales with a gradient row. The accompanying program checks finite algebraic identities and examples using exact arithmetic.</p>",
+  "keywords": [
+    "quasiregular maps",
+    "outer distortion",
+    "higher integrability",
+    "weak endpoint",
+    "operator-distance stability",
+    "exterior forms"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/sharp-weak-lp-endpoint-outer-distortion-quasiregular-all-dimensions",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

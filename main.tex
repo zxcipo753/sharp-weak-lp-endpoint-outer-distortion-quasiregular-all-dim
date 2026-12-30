@@ -35,17 +35,23 @@ in all dimensions \(n\ge 3\)}
 \maketitle
 
 \begin{abstract}
-Let $f\in W^{1,n}_{\mathrm{loc}}(\Omega,\mathbb R^n)$ satisfy
-$\|Df\|_{\mathrm{op}}^n\le K\det Df$ almost everywhere, where $n\ge3$ and $K>1$.
-We prove a local weak-\(L^{p_*}\) estimate for $g=\|Df\|_{\mathrm{op}}$ at
-$p_*=nK/(K-1)$. At the same exponent, $g^{p_*}$ times the operator distance
-of $Df/g$ from the two-sided rotation orbit of
-$\operatorname{diag}(1,\ldots,1,1/K)$ is locally integrable.
-Radial maps show that the exponent and the first power of the distance are sharp.
-The proof uses a finite truncation for periodic gradients with signed Jacobians.
-In every odd dimension $2k+1\ge5$, a mixed exterior product couples projected
-$k$-forms at two scales with the remaining gradient row. The resulting estimate
-also allows a weighted error in the distortion inequality.
+For $n\ge3$, $K>1$ and $f\in W^{1,n}_{\mathrm{loc}}(\Omega,\mathbb R^n)$
+with $g^n\le K\det Df$ almost everywhere, $g=\|Df\|_{\mathrm{op}}$,
+we prove that at $p_*=nK/(K-1)$ the measures
+$\lambda^{p_*}\mathbf1_{\{g>\lambda\}}\,dx$ converge locally against
+continuous compactly supported tests to a singular Radon measure.
+The limit can be atomic or diffuse of full Hausdorff dimension.
+We obtain the sharp local weak-$L^{p_*}$ bound together with local
+integrability of $g^{p_*}$ times the operator distance of $Df/g$ from
+the two-sided rotation orbit of $\operatorname{diag}(1,\ldots,1,1/K)$.
+The first power of the distance is optimal. We characterize the
+nonincreasing bounds on the rearrangement of the additive error and on
+the relative error at large gradients that preserve both estimates.
+In odd dimensions at least five, near equality determines the profile
+of two projections at different heights. In the plane, the same tail
+measure, subtracted with coefficient one, restores lower semicontinuity
+of the critical Burkholder energy under locally uniform convergence of
+$K$-quasiregular maps. No other coefficient works. A middle-minor version holds in all even dimensions.
 \end{abstract}
 
 \section{Endpoint and stability estimates}\label{sec:results}
@@ -71,6 +77,12 @@ For every ball $B$ with $2B\Subset\Omega$,
 \]
 In particular $g\in L^{p_*,\infty}_{\mathrm{loc}}$ and
 $g\in L^q_{\mathrm{loc}}$ for every $1\le q<p_*$.
+Moreover there exists a nonnegative Radon measure $\mu_f$ on $\Omega$,
+singular with respect to Lebesgue measure, such that
+\[
+ \lim_{\lambda\to\infty}\lambda^{p_*}\int_{\{g>\lambda\}}\varphi\,dx
+       =\int_\Omega\varphi\,d\mu_f\qquad(\varphi\in C_c(\Omega)).
+\]
 \end{theorem}
 
 The estimate requires no injectivity or multiplicity bound. On the part of $B$
@@ -79,31 +91,73 @@ a strong $p_*$ moment with a factor $1/\delta$.
 The radial stretch in Section~\ref{sec:optimality} explains why this restriction matters.
 
 \subsection{Relation to earlier work}
-The exponent here corresponds to the outer-dilatation formulation recorded by
-Dole\v{z}alov\'a, Kangasniemi and Onninen~\cite[eq.~(1.6)]{dko}.
-There the exponent is expressed as a multiple of $n$.
-We start from finite local $n$-energy and impose only the outer inequality.
-A simultaneous prescribed bound on inner and outer dilatation leads to a
-different sharp-exponent question. Initial Sobolev exponents below $n$ are
-also outside our hypotheses.
+The exponent is the one in the outer-dilatation problem recorded by
+Dole\v{z}alov\'a, Kangasniemi and Onninen~\cite[eq.~(1.6)]{dko},
+who write the Sobolev exponent as a multiple of $n$.
+For homeomorphisms Chrontsios Garitsis and Tyson~\cite[after (1.4)]{cgt}
+formulate the question for both Sobolev and reverse H\"older exponents.
+The bound on balls gives the corresponding subcritical estimates on a
+cube with its concentric double on the right, by covering it with a
+bounded number of balls of comparable diameter whose doubles lie inside
+the doubled cube. A simultaneous prescribed bound on inner and outer
+dilatation leads to a different sharp-exponent question. We start from
+finite local $n$-energy. Section~\ref{sec:local} includes the subcritical
+estimate with additive data discussed after (1.6) in~\cite{dko}.
 
-Agazzi et al.~\cite[Theorem~1 and Section~2]{agazzi} prove a planar
-quasiconvexity theorem and derive the sharp norm of the Beurling--Ahlfors
-transform. Their introduction announces extensions to forms and applications
-to higher integrability in even dimensions. We use their idea of projecting
-a potential in $L^2$ and testing by translations. Section~\ref{sec:projection}
-proves the saturation and integral properties needed for a joint constraint
-on a tuple of forms.
+The planar exponent is due to Astala~\cite[Corollary~1.2]{astala}.
+For the planar weighted estimate, including noninjective maps, see
+Astala, Iwaniec, Prause and Saksman~\cite[(1.6)]{aips}.
+Agazzi et al.~\cite[Theorem~1, Corollary~2 and Lemma~4]{agazzi}
+give a planar quasiconvexity theorem and the sharp norm of the
+Beurling--Ahlfors transform. They announce an extension to forms and
+applications in even dimensions. We use their idea of projecting a
+potential in $L^2$ and testing by translations. Section~\ref{sec:projection}
+proves the required projection properties for a joint constraint on forms.
 
-Shuo Zhang's December 2026 preprint~\cite{zhang} treats the three-dimensional
-subcritical range $q<3K/(K-1)$ without injectivity, using scalar projections
-paired with cofactors. Our three-dimensional argument puts a single Euclidean
-constraint on the full derivative. We make no priority claim for that
-subcritical result or for the announced even-dimensional program.
-Our focus is the sharp weak endpoint together with the first-power weighted
-operator-distance estimate in every dimension $n\ge3$. The proof for
-\emph{all} odd dimensions $n=2k+1\ge5$ uses the identity $k+k+1=n$ to
-avoid a loss from pairing exterior powers of unequal degrees.
+Zhang~\cite{zhang} treats the three-dimensional subcritical range without
+injectivity, using scalar projections paired with cofactors. We put one
+Euclidean constraint on the full derivative. Chen and Zhong~\cite[Theorem~1]{cz}
+give a candidate proof of the subcritical estimates in every dimension.
+Their higher odd-dimensional argument also couples scales by two
+exponentials and uses a finite certificate for continuous parameter ranges.
+
+Independently and contemporaneously, Huang, Kai and Li~\cite[Theorems~1.1--1.4]{hkl}
+obtain the weak endpoint, the first-power distance estimate and its
+sharpness. They also obtain a linear gain in the exponent under uniform
+separation from the orbit and characterize the extremal distributions
+for sharp moments with identity boundary data. Their Burkholder
+inequality for certain affine boundary values assumes a nonnegative
+Jacobian in odd dimensions. Their rearrangement estimate gives the weak
+endpoint for additive data in $L^{p/n,1}$, with a sharp logarithmic loss
+on the larger Lorentz scales.
+For fixed $p$ their Proposition~5.1 is equivalent up to constants to
+Proposition~\ref{prop:periodic} below. Their two-factor defect is bounded
+above by $\rho$ and below by $\rho/\binom n2$, by counting pairs of
+omissions. To bound the tail starting at $T$ from our estimate use the
+cutoff $T/3$. Both arguments use
+mixed minors at two heights. Their proof in higher odd dimensions uses
+a common random cutoff. We estimate the loss from a displaced starting
+height directly. Keeping the projection at each physical height fixed
+as the cutoff moves is central to the limit theorem.
+
+The limit here concerns every admissible map, with no extremality or
+boundary condition. We use the rigidity of near equality on a moving
+band of heights and recover the tail from a single average on logarithmic
+scales. We also give converses for arbitrary decreasing error bounds,
+including simultaneous relative errors at large gradients.
+We prove the periodic inequalities and their consequences here without
+assuming any of the preprint results.
+
+There is a variational reason to keep track of the mass in the limit.
+Under locally uniform convergence a sequence of maps can lose critical
+Burkholder energy at a point. It can also spread a collection of point
+masses over a region. In Section~\ref{sec:energy} we show that these two
+processes determine the same correction, with coefficient one. This
+answers the planar question following Theorem~1.5 in~\cite{afgkk} and
+gives a lower semicontinuity theorem for an energy of middle minors in
+even dimensions. For identity boundary values in those dimensions,
+maximal limiting mass already forces the entire extremal distribution
+above level one (Proposition~\ref{prop:mass}).
 
 \subsection{A weighted distortion error}
 For a nonzero matrix $L$ let $P=L/\|L\|_{\mathrm{op}}$, $D=\det P$,
@@ -128,13 +182,18 @@ $L=Df$ and $2B\Subset\Omega$. Then
  \end{split}
 \end{equation}
 
-The right side may be infinite.
+The right side may be infinite. If $g^p(d-D)_+$ is locally integrable
+on $\Omega$, the measure conclusion of Theorem~\ref{thm:main} holds with
+$p$ in place of $p_*$.
 \end{theorem}
 
 For $p=p_*$, the outer inequality gives $D\ge d=1/K$ wherever $g>0$,
 so the error vanishes. In general the error density is
 $g^{p-n}(dg^n-J)_+$. Section~\ref{sec:optimality} gives an example
-showing why its weight matters.
+showing why its weight matters. Theorem~\ref{thm:errors} gives an
+equivalent test for universal validity under prescribed additive and
+relative error bounds. For an additive error alone the largest
+rearrangement-invariant class is $L^{p/n,1}$.
 
 \subsection{The periodic inequality}
 A spatial cutoff can change the sign of the Jacobian. We therefore work
@@ -143,7 +202,7 @@ are over a flat torus, and $\mathbf{1}_E$ denotes the indicator of $E$.
 
 \begin{proposition}[Finite truncation]\label{prop:periodic}
 Let $p>n$, $h=p-n$, $d=h/p$ and $u\in W^{1,n}$ be periodic with values
-in $\mathbb R^n$. For $G=\|Du\|_{\mathrm{op}}$, $P=Du/G$, $D=\det P$ and
+in $\mathbb R^n$. For $G=\|Du\|_{\mathrm{op}}$, $P=Du/G$ (zero if $G=0$), $D=\det P$ and
 $T>0$, put $W_{p,T}=G^n\min(G,T)^h$. Then
 \begin{equation}\label{eq:2}
  \int W_{p,T}\big[(D-d)_++\rho(P)+\mathbf1_{\{G>2T\}}\big]
@@ -156,6 +215,19 @@ The indicator controls the weak tail, the determinant surplus controls
 the last singular value, and $\rho$ controls the other $n-1$ singular values.
 The proof keeps the finite cutoff until the error terms have been estimated.
 
+\paragraph{Why two heights?}
+At the radial stretch the two complementary degrees $k,k+1$ in odd
+dimension have different homogeneities. Taking a separate maximum at
+each height replaces a mean by a strictly larger root mean square,
+destroying the endpoint sign. The identity $k+k+1=n$ lets us pair
+two projected $k$-forms with one derivative row. Their integral still
+vanishes when the projections are made at different heights. We choose
+the coupling so that at the radial stretch the first variation tangent
+to the constraint sphere vanishes after the switch. A strict loss for
+departures from this switch survives the integration. It will be used
+twice, first to control all measurable choices and then to identify the
+profile responsible for any mass escaping to high levels.
+
 \paragraph{Proof structure.}
 Section~\ref{sec:projection} proves the common projection lemma.
 Section~\ref{sec:profiles} establishes Proposition~\ref{prop:periodic}
@@ -164,8 +236,16 @@ Section~\ref{sec:mixed} constructs a functional of the projected fields at
 different scales. Sections~\ref{sec:rank} and~\ref{sec:costs} bound it for
 arbitrary measurable sets of scales. Section~\ref{sec:start} deals with the
 starting scale imposed by $T$ and completes the signed periodic estimate.
-Section~\ref{sec:local} localizes the estimate, first below $p$ and then at $p$.
-The appendices give independent comparisons and examples. The proofs of Theorems~\ref{thm:main} and~\ref{thm:error} use only Sections~\ref{sec:projection}--\ref{sec:local}.
+Section~\ref{sec:local} localizes the estimate using a truncated weak norm.
+Section~\ref{sec:limit} recovers the limiting measure, and
+Sections~\ref{sec:errors} and~\ref{sec:optimality} give the error criteria
+and examples. Section~\ref{sec:energy} applies the limit theorem to
+critical energies. The proofs use no results from the appendices.
+
+\paragraph{Dimension two.}
+The even-dimensional arguments also prove the estimates, limits and
+error criteria for $n=2$. Here $k=1$ and $\rho(P)=0$ at norm one.
+The three-dimensional and higher odd-dimensional arguments are separate.
 
 \begingroup
 \setlength{\parskip}{0pt}
@@ -616,8 +696,12 @@ If $\|P\|_{\mathrm{op}}=1$, $D\ge d$ and \eqref{eq:16} holds on the entire line,
 \end{theorem}
 
 There is no bound on the number of intervals or any restriction to step controls.
-Sections~\ref{sec:rank} and~\ref{sec:costs} prove this estimate. Section~\ref{sec:start} then
-treats the starting time imposed by the cutoff.
+Sections~\ref{sec:rank} and~\ref{sec:costs} prove this estimate. The
+comparison path is free before zero and equal to $I_N$ afterwards in
+proper singular frames. We first bound the gain from changing the active
+directions at a fixed set of times, then charge this gain to the cost of
+changing that set. Section~\ref{sec:start} treats the starting time imposed
+by the cutoff.
 
 \subsubsection*{Two operator estimates}
 
@@ -625,21 +709,13 @@ For a diagonal partial isometry of rank at most $n-1$,
 \begin{equation}\label{eq:20}
                            \|Q\|\le \kappa=\sqrt{k/j}.
 \end{equation}
-For one missing direction, partition the entries of a compound matrix according to whether their
-two indices contain that direction. In \eqref{eq:12} the block containing it in both indices
-couples only to the block containing it in neither. Absolute row sums in these two blocks are at
-most $1,k/j$ respectively. The two remaining blocks couple to each other with row sums at most
-$k/j$. The operator bound follows by Cauchy in each row and then summing using the column sums.
-Removing further diagonal entries can only decrease these absolute sums. For $P=I_n$ use
-$\|Q\|\le1$ and $QI=I$.
-
-Equivalently let $C$ be the matrix of absolute values of the entries of $jQ$ in the coordinate
-basis. For a zero-one diagonal $P$ with retained set $H_0$, row $(I,H)$ has one neighbor for
+Let $C$ be the entrywise absolute value of $jQ$ in the coordinate basis.
+For a zero-one diagonal $P$ with retained set $H_0$, row $(I,H)$ has one neighbor for
 each $i\in H_0\setminus(I\cup H)$, namely $((I\cup\{i\})^c,(H\cup\{i\})^c)$. Its neighbor has
 degree $|H_0\cap((I\cap H)\cup\{i\})|$. For deficient rank every degree is at most $j$. If the
 degree of the original row is $j$, then $I=H$ and every omitted coordinate is in $I$, so every
 neighbor has degree at most $k$. Thus the row sums of $C^2$ are at most $kj$. Applying the
-maximum coordinate bound to an eigenvector of $(jQ)^2$ proves \eqref{eq:20} as well.
+maximum coordinate bound to an eigenvector of $(jQ)^2$ proves \eqref{eq:20}. For $P=I_n$ use $\|Q\|\le1$ and $QI=I$.
 
 Also $\mathcal K$ is positive semidefinite on $L^2(s\,d\mu)$. Conjugation by $e^{-(p-1)t/2}$
 gives a positive sum of kernels $e^{-b_*|t-v|}$ with $b_*=(p-1)/2-l>0$. Each is the inner
@@ -761,7 +837,9 @@ the new matrix. The value of $d$ in \eqref{eq:23} stays fixed during this interp
 for the new free controls will be needed.
 
 Use $R,T$ of \eqref{eq:21} and put $y=s\mathcal K(F_0 x)$. The value at fixed schedule and
-active controls is separately affine in the singular values. More precisely the part depending
+active controls is separately affine in the singular values. This refers to
+the functional with the free entries recomputed at each vertex, even if a
+recomputed free entry would be inadmissible for the path problem. More precisely the part depending
 on the active controls is
 \begin{equation}\label{eq:24}
  \int\chi\left[-|Z|^2+(x a+y b):Z+
@@ -884,7 +962,9 @@ For type one $\bar V=x+y+R$. When $R\ge As$ the slope bound is immediate, and ot
 sx-xR$ yields $\bar V\ge x+sx+(1-x)R$ for $x\le2$, with $|R|\le As$ in this case. For $x\ge2$
 one has $R\ge0$, so both estimates follow directly from \eqref{eq:25}.
 
-Consequently, by optimizing the linear term against $c_*x|U|^2/2$, the increase in the integral is bounded above by
+The term $(1-\bar V/2)(1-|Z|^2)$ is nonpositive on the active set,
+since $|Z|=1$ for $x<2$. Optimizing the remaining linear term against
+$c_*x|U|^2/2$ bounds the increase in the integral by
 \begin{equation}\label{eq:28}
             (1-e)\,\mathcal L,\qquad
   \mathcal L=\frac{jk}{2n^2 c_*}\int\chi\,\zeta^2/x\,d\mu .
@@ -1058,25 +1138,30 @@ Here are details of the elementary numerical bounds in \eqref{eq:38}. For $k=2$ 
 \]
 using $A\le2r/5$, $s\le10/7$. For $k\ge3$, drop the positive $Asd(x-1)/2$, use $s\le1.26$,
 $2k/n^2\le6/49$ and $d\le x^{-2}$. The expression $1-dx+(1-x)/k+rx/n$ is concave in $1/k$ on
-$[0,1/3]$. At zero use $1-dx\ge1-\sqrt d=r/(1+\sqrt d)$, which exceeds $.38r+(6/49)1.26r^2$. At
+$[0,1/3]$. At zero use $1-dx\ge1-\sqrt d=r/(1+\sqrt d)$, which exceeds $.38r+(6/49)\cdot1.26r^2$. At
 the other end it suffices to prove
 \[
- L_3=1-dx+(1-x)/3+rx/7-\tfrac6{49}1.26 r^2-.38r\ge0.
+ L_3=1-dx+(1-x)/3+rx/7-\tfrac6{49}\cdot1.26 r^2-.38r\ge0.
 \]
 Both $L_i$ are concave in $d$ and decreasing in $x$ at fixed $d$. At $d=0$ substitute $x=2$. At
-$d=1/2$ use $x\le4/3$ or $10/7$ respectively. On the other upper boundary set
-$(x,d)=(z^a,z^{-b})$ with $(a,b)=(2,5)$ or $(1,2)$. The intervals $[l,u]=[1.14,1.42]$ and
-$[1.4,2]$ cover the respective boundary parts. The coefficients of
+$d=1/2$ use $x\le4/3$ or $10/7$ respectively. For the remaining boundary
+put $v=x-1$. When $d=x^{-5/2}$ we have
 \[
-              (1+t)^{2b+a} z^{2b} L_i,\qquad
-                   z=(l+ut)/(1+t)
+ \frac{L_2}{r}=.78-.30v-\frac{1.5v}{(1+v)^{5/2}-1}
+               -\frac8{35}+\frac{8+10v}{35(1+v)^{5/2}} .
 \]
-are all positive. For a short reproducible arithmetic certificate, compute the displayed
-expression at integers $0,\ldots,2b+a$. Starting with this vector $v$ and polynomial $P=0$, for
-$m=0,\ldots,2b+a$ add
-$v_0\prod_{i=0}^{m-1}(t-i)/m!$ to $P$, then replace $v$ by its consecutive forward differences.
-This gives the polynomial by interpolation, with respectively 13 and 6 positive coefficients.
-The function \texttt{late} in \texttt{verify.py} checks each coefficient over the rationals.
+On $0\le v\le1$ the denominator in the first fraction is at least
+$v q(v)$, where $q(v)=2.5+1.875v+.2v^2$, by Taylor's formula
+(the third derivative is at least $15/(8\sqrt2)$).
+The function $.78-.30v-1.5/q(v)$ is concave since $(q')^2>.2q$.
+Its endpoint values exceed $.152$. The last two terms together decrease
+to a value greater than $-.138$. When $d=x^{-2}$ we have $v\ge .4$ and
+\[
+ \frac{L_3}{r}=.62+\frac{1+v}{7}-\frac v3-\frac4{3(2+v)}
+                  -\frac6{49}\cdot1.26r .
+\]
+The first four terms form a concave function with endpoint values
+greater than $.126$ on $[.4,1]$. The loss is at most $.116$ since $r\le3/4$.
 This proves \eqref{eq:38}.
 
 Now insert the early active set $E$, using \eqref{eq:18} with all future controls in place.
@@ -1457,92 +1542,513 @@ Integrating and using \eqref{eq:43} proves \eqref{eq:2}.
 
 \section{Localization and the operator distance}\label{sec:local}
 
-\begin{proof}[Proof of Theorem~\ref{thm:error}]
-Let $R$ denote the radius of $B$. We prove \eqref{eq:1} using \eqref{eq:2}. Use the normalized
-integral on the fixed ball $2B$ throughout the estimates, also for functions supported in that
-ball and extended by zero. Write $D_f$ for the normalized determinant of $Df$, and put
+\subsection{Two estimates at a finite height}
+For a periodic map use $G,P,D$ from Proposition~\ref{prop:periodic}. We
+first record the elementary bound
 \[
- M^p=\left(\fint_{2B}g^n\right)^{p/n}+\fint_{2B}(d-D_f)_+g^p.
+ \operatorname{dist}(P,\mathcal R_d)\le C_{n,p}(|D-d|+\rho(P)).
 \]
-Assume $M<\infty$. Choose $0\le\eta\le1$ supported in $2B$, one on $B$, with $|\nabla\eta|\le
-C/R$. Take $u=\eta(f-f_{2B})$ where $f_{2B}$ is the mean. Extend $u$ by zero and regard it as
-periodic on a cube containing $2B$ in its interior. Set $e=|f-f_{2B}||\nabla\eta|$. We have
+For $D\le0$ use $2\le 2(d-D)/d$. For $D>0$, matching ordered singular
+frames gives the exact distance $\max(1-\sigma_{n-1},|\sigma_n-d|)$,
+since every singular value is $1$-Lipschitz by the min--max formula.
+Also $0\le\sigma_n-D\le(n-1)(1-\sigma_{n-1})$. If
+$1-\sigma_n\ge(1-d)/(2n)$ use
+$\rho\ge(1-\sigma_n)(1-\sigma_{n-1})$ by the omission interpretation.
+Otherwise $1-D\le n(1-\sigma_n)<(1-d)/2$ and $D-d$ controls the distance.
+
+Take a ball $2B\Subset\Omega$ and write $\langle\cdot\rangle$ for integration
+on $2B$ with normalized volume. Put $A=\langle g^n\rangle^{1/n}$. Choose
+a smooth $0\le\eta\le1$ supported inside $2B$, equal to one on $B$, with
+$|\nabla\eta|\le C/R$ for radius $R$ of $B$. Extend $u=\eta(f-f_{2B})$
+by zero and periodically to a large cube, where $f_{2B}$ is the mean.
+For $e=|f-f_{2B}||\nabla\eta|$ we have
 \begin{equation}\label{eq:55}
-                 \left(\fint_{2B} e^a\right)^{1/a}
-                      \le C_{n,a}M \qquad(n<a<\infty).
+                 \langle e^a\rangle^{1/a}\le C_{n,a} A
+                           \qquad(n<a<\infty).
 \end{equation}
-For a proof, scale to the unit ball and average the absolute difference $|f(x)-f(y)|$ in $y$,
-integrating derivatives on the segments from $x$ to $y$ for smooth $f$. After putting
-$z=x+t(y-x)$, the kernel is bounded by
-$C_n|z-x|\int_{|z-x|/2}^1 t^{-n-1}\,dt\le C'_n|z-x|^{1-n}$.
-Truncate the kernel outside a ball of radius two and denote it by $b$. Then $b\in L^s$ for
-$1/s=1-1/n+1/a$. For a nonnegative $v\in L^n$, apply H\"older to the factorization
+For a proof, scale to the unit ball and average $|f(x)-f(y)|$ in $y$,
+integrating derivatives on segments for smooth $f$. With $z=x+t(y-x)$
+the kernel is bounded by
+$C_n|z-x|\int_{|z-x|/2}^1t^{-n-1}\,dt\le C'_n|z-x|^{1-n}$.
+Truncate this last kernel outside radius two and call it $b$.
+Then $b\in L^s$ for $1/s=1-1/n+1/a$. For $v\ge0$ apply H\"older to
 \[
  v(y)b(x-y)=(v(y)^n b(x-y)^s)^{1/a}v(y)^{1-n/a}b(x-y)^{1-s/a}.
 \]
-Taking the $a$-th power and integrating in $x$ gives $\|v*b\|_a\le\|v\|_n\|b\|_s$. Apply this
-with $v$ equal to the gradient norm on the ball, extended by zero. Approximate by mollification
-on a neighborhood of the closed ball. Rescaling gives \eqref{eq:55}.
+Raise to the $a$-th power and integrate in $x$ to get
+$\|v*b\|_a\le\|v\|_n\|b\|_s$. Apply this with the gradient norm extended
+by zero. Mollification on a neighborhood of the closed ball and rescaling
+give \eqref{eq:55}.
 
-Write $G=\|Du\|_{\mathrm{op}}$, $D=\det Du/G^n$. For every $a\in(n,p]$ put
-$W_a=G^n\min(G,T)^{a-n}$. On $G>2e$, $G/2\le\eta g\le 3G/2$ and
+For $h=p-n$ write
+\[
+ w_T=G^{n/p}\min(G,T)^{h/p},\qquad
+ S(T)=\sup_{0<r\le T}r^h\langle G^n\mathbf1_{\{G\ge r\}}\rangle .
+\]
+Both $S(T)$ and $\langle w_T^p\rangle$ are finite. By \eqref{eq:2}
+at cutoff $r/3$ for $r\le T$, and at $T$ for the distance, we get
 \begin{equation}\label{eq:56}
- (d-D)_+W_a
- \le C_{n,a}(d-D_f)_+g^a+C_n(e/G)W_a .
+ S(T)+\langle w_T^p\operatorname{dist}(P,\mathcal R_d)\rangle
+                 \le C_{n,p}\langle w_T^p(d-D)_+\rangle.
 \end{equation}
-Indeed $|G-\eta g|\le e$ and the difference of determinants is at most $C_neG^{n-1}$ by
-multilinearity. Compare $dG^n-\det Du$ to $\eta^n(dg^n-\det Df)$ before taking the positive
-part. On $G\le Le$ one may always bound the left side by $2L^ae^a$. Also
-$\fint_{2B}(d-D_f)_+g^a\le 2^{1-a/p}M^a$ by H\"older with the weight $(d-D_f)_+\le2$.
+Here $w_{r/3}\le w_T$, and the weight at $G\ge r$ is $(r/3)^hG^n$.
+Since $\min(G,T)\le w_T\le G$, for $\lambda\le T$ we have
+$\lambda^p\langle\mathbf1_{\{w_T>\lambda\}}\rangle\le S(T)$.
+For $\lambda>T$ use Chebyshev on $G>T$ with $w_T^p=T^hG^n$.
+Consequently for $0<a<p$,
+$\langle w_T^a\rangle^{1/a}\le C_{a,p} S(T)^{1/p}$ by layer cake.
 
-First choose $\max(n,p-1)<q<p$, for example the midpoint of this interval. Apply \eqref{eq:2} at
-exponent $q$ with $d_q=1-n/q<d$. Since
-\[
- d-d_q\le (D-d_q)_++(d-D)_+,\qquad
-                (d_q-D)_+\le(d-D)_+,
-\]
-this gives $\int W_q\le C_{n,p}\int(d-D)_+W_q$. Use \eqref{eq:56} on $G>Le$, choosing $L>2$
-large enough to absorb the term with $e/G$ into half the left side. Use \eqref{eq:55} on the
-complement. We get $\fint_{2B} W_q\le C_{n,p}M^q$ uniformly in $T$. Monotone convergence gives
-the same bound for $G^q$.
-
-At exponent $p$ use \eqref{eq:56} on $G>2e$, bounding its last term by $C_neG^{p-1}$. By
-H\"older with exponents $q/(p-1)$ and $q/(q-p+1)$ and \eqref{eq:55}, the normalized integral of
-this product is at most $C_{n,p}M^p$. Here $q/(q-p+1)>p$. The complement is controlled by
-\eqref{eq:55} at $a=p$. Thus \eqref{eq:2} implies
+On $G>2e$, $G/2\le\eta g\le3G/2$. Multilinearity gives
+$|\det Du-\eta^n J|\le C_neG^{n-1}$, and the same bound holds for
+$|G^n-\eta^n g^n|$. Hence
 \begin{equation}\label{eq:57}
- \fint_B g^n\min(g,T)^h
-   \big[(D_f-d)_++\rho(P)+\mathbf1_{\{g>2T\}}\big]
-                      \le C_{n,p}M^p.
+ w_T^p(d-D)_+\le
+ \eta^n\min(G,T)^h(dg^n-J)_++C_n e w_T^{p-1},
 \end{equation}
-On $B$ we again have $P=Df/g$. For $T=\lambda/2$ and $g>\lambda$, the tail integrand is at least
-$2^{-h}\lambda^p$, giving the weak estimate. Taking $T\to\infty$ in the first two terms gives
-the corresponding weighted strong estimates.
+since $w_T^p/G\le w_T^{p-1}$. On $G\le2e$ use $2(2e)^p$ instead.
+In the average, the term with $e w_T^{p-1}$ costs at most
+$C A S(T)^{1-1/p}$ by H\"older with \eqref{eq:55} at $a>p$ and the
+preceding moment bound. By Young's inequality it can therefore be absorbed
+in \eqref{eq:56} at cost $C_{n,p}A^p$.
 
-To pass to the distance, for $D_f\le0$ use $\operatorname{dist}(P,\mathcal R_d)\le2\le
-2(d-D_f)_+/d$. For $D_f>0$ take proper singular frames and set $L_0=\sum_{i<n}(1-\sigma_i)$.
-Since $0\le\sigma_n-D_f\le L_0$, replacing the singular values by $1,\ldots,1,d$ costs at most
-$2L_0+|D_f-d|$. If $1-\sigma_n\ge(1-d)/(2n)$ then
+\begin{proof}[Proof of the estimates in Theorems~\ref{thm:error}
+and~\ref{thm:main}]
+On $G>2e$ use $\min(G,T)\le 2g$ in \eqref{eq:57}. We obtain
 \[
- \frac{1-d}{2n}L_0\le\sum_{i<j}(1-\sigma_i)(1-\sigma_j)
-                          \le\binom n2\rho(P).
+ S(T)+\langle w_T^p\operatorname{dist}(P,\mathcal R_d)\rangle
+ \le C_{n,p}\big[A^p+\langle g^{p-n}(dg^n-J)_+\rangle\big].
 \]
-The upper bound counts the expected number of pairs of omitted coordinates. Otherwise
-$1-D_f\le\sum_i(1-\sigma_i)<(1-d)/2$, so $D_f-d>(1-d)/2$ and the trivial distance bound
-suffices. In all cases the distance is bounded by $C_{n,p}(|D_f-d|+\rho(P))$. The negative part
-of the determinant difference is already in $M^p$. This proves \eqref{eq:1}.
+Let $T$ tend to infinity and restrict to $B$, where $Du=Df$. The first
+term controls the weak norm and the second increases to the distance
+integral, giving \eqref{eq:1} after changing the volume normalization.
+For $p=p_*$ the error vanishes under outer distortion. Integration of
+$q\lambda^{q-1}|B\cap\{g>\lambda\}|$ using the volume bound at zero and the
+weak estimate at infinity gives every asserted lower moment. A finite
+cover gives the local assertions. Section~\ref{sec:limit} proves the
+remaining statements about limits.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:main}]
-Take $p=p_*=nK/(K-1)$ in \eqref{eq:1}. The inequality $g^n\le KJ$ makes the error term zero. For
-$1\le q<p$, the layer-cake integral of $q\lambda^{q-1}|\{g>\lambda\}\cap B|$ is finite by
-\eqref{eq:1} at infinity and the volume bound at zero. Cover compacta by finitely many such
-balls. This proves the asserted local bounds.
+\subsection{Subcritical data}
+For clarity, if $dg^n-J\le F$, $F\ge0$, then for every $n<q<p$
+\[
+ \fint_B g^q\le C_{n,p,q}\left[A^q+\langle F^{q/n}\rangle\right].
+\]
+Indeed use \eqref{eq:2} at $q$ with $d_q=1-n/q<d$.
+Since $d-d_q\le(D-d_q)_++(d-D)_+$, this bounds
+$\langle W_{q,T}\rangle$ by $C\langle W_{q,T}(d-D)_+\rangle$.
+On $G>2e$ use the determinant comparison above and
+$\min(G,T)^{q-n}\le W_{q,T}^{1-n/q}$ to bound the integrand on the right by
+$F W_{q,T}^{1-n/q}+C e W_{q,T}^{1-1/q}$.
+Use Young's inequality, \eqref{eq:55} and monotone convergence.
+Thus the usual additive hypothesis $g^n\le KJ+\Sigma$ with
+$\Sigma\ge0$ works with $d=1/K$ and $F=\Sigma/K$.
+For a variable coefficient $1\le K(x)\le K$, take $F=\Sigma$:
+on $J\ge0$ the constant bound applies, and on $J<0$ one has
+$dg^n-J\le g^n-K(x)J$.
+
+\section{The limit of the critical tails}\label{sec:limit}
+
+A bound on a weak norm allows persistent oscillation in the logarithm of the
+level. We prove that such oscillations disappear here. The essential point
+is to use the \emph{same} projected field at a given physical height for
+every truncation. The spatial integral of the comparison is then monotone
+in the cutoff. We identify the part of this integral that can escape to
+large gradients.
+
+\begin{theorem}[Periodic tails]\label{thm:periodictail}
+In the notation of Proposition~\ref{prop:periodic}, assume
+$\int G^p(d-D)_+<\infty$. Then $\lim_{\lambda\to\infty}
+\lambda^p|\{G>\lambda\}|$ exists and is finite.
+\end{theorem}
+
+\subsection{Recovering a tail from one average}\label{sec:recover}
+Write $\nu$ for the image of $G^p\,dx$ on $\{G>0\}$ under $\log G$.
+By \eqref{eq:2} the masses of all unit intervals are uniformly bounded.
+We also have
+\[
+ \int G^p\big(|D-d|+\rho(P)\big)<\infty,\qquad
+ \sup_{R>0}R^h\int_{G>R}G^n<\infty .
+\]
+We will find a kernel $K$ supported on $[0,\infty)$, continuous and
+exponentially decreasing at infinity, such that
+\begin{equation}\tag{57a}\label{eq:average}
+                 \int K(v-u)\,d\nu(v)\longrightarrow L
+                    \qquad (u\to\infty).
+\end{equation}
+
+\begin{lemma}\label{lem:recover}
+Suppose $K(w)=\mathbf1_{\{w>0\}}\sum_i a_i e^{-b_iw}$ with $b_i>0$,
+$\sum_i a_i=0$, and $R(z)=\sum_i a_i/(z+b_i)$ has no zero on the imaginary
+axis. Then \eqref{eq:average} implies the conclusion of
+Theorem~\ref{thm:periodictail}, with limit $L/(pR(0))$.
+\end{lemma}
+\begin{proof}
+Along any sequence $u\to\infty$ take a vaguely convergent subsequence of
+$\nu(u+\cdot)$, with limit $\sigma$. This follows by diagonal extraction
+on a countable dense family of compactly supported tests on each bounded
+interval and representation of positive functionals by measures.
+The unit interval bound and exponential decay allow passage to the limit
+for every translate of $K$. Thus $\sum_i a_i R_{b_i}\sigma=L$, where
+\[
+ R_b\sigma(t)=\int_{(t,\infty)}e^{-b(v-t)}\,d\sigma(v).
+\]
+In distributions $(b-\partial_t)R_b\sigma=\sigma$, by testing and integrating
+by parts. With $Q(z)=\prod_i(z+b_i)$ and $N=QR$, this gives
+$N(-\partial_t)\sigma=Q(0)L$. Convolve with any smooth compactly supported
+function of integral one. The resulting bounded function on the whole line
+must be the constant $L/R(0)$. Indeed the difference satisfies the homogeneous
+equation, and no root lies on the imaginary axis. Alternatively, factor the
+polynomial and successively use that a bounded solution of $y'=a y$ with
+$\operatorname{Re}a\ne0$ is zero. All derivatives of the convolution are
+bounded. Approximate identities now give $\sigma=(L/R(0))\,dt$.
+The limit is unique. Testing with $e^{-pw}\mathbf1_{\{w>0\}}$ is permitted
+by exponential decay and absence of an atom at zero. The resulting integral
+before passage to the limit is exactly $e^{pu}|\{G>e^u\}|$.
 \end{proof}
+
+\subsection{One-scale comparisons}
+In dimension three and even dimensions take $m,b$ as in \eqref{eq:11}.
+For $w>0$ set
+\[
+ K(w)=e^{-hw}H_d(e^{-w})
+      =\frac1p e^{-hw}-\frac{b+d}{h+m} e^{-(h+m)w}+\frac b p e^{-pw},
+\]
+and set $K=0$ elsewhere. The value and right derivative vanish at zero
+by Section~\ref{sec:simpleproof}. The three rates are distinct, so the
+numerator of $R$ over their common denominator is a nonzero constant
+(the coefficients of $z^{-1},z^{-2}$ at infinity vanish).
+
+With the profiles $W_d$ of Section~\ref{sec:profiles0}, put
+\[
+ A(t)=\int_{\{G>t\}}G^n W_d(t/G)\,dx .
+\]
+For $D\ge0$ use the Lipschitz dependence on $D$ and the comparison for
+$J-M_t$. For $D<0$ use $|D-d|\ge d$ and the bound up to $4G$. Since
+$\int(J-M_t)\le0$, these give
+\[
+ A(t)\le C_{n,p}\int_{\{4G\ge t\}}G^n |D-d|\,dx .
+\]
+The right side is integrable against $t^{h-1}dt$. But
+$\int_0^T t^{h-1} A(t)\,dt=\int K(v-\log T)\,d\nu(v)\ge0$
+by Fubini and \eqref{eq:11}. Its positive variation is finite, hence it
+has a finite limit. Lemma~\ref{lem:recover} applies.
+
+\subsection{Rigidity of the two-scale comparison}\label{sec:rigidity}
+We now take $n=2k+1\ge5$. Use $F$ from \eqref{eq:18}. Throughout this
+subsection fix $0<\epsilon<1$ with $\epsilon^k<.9$. The path before
+$t=\log\epsilon$ is free. On the rest of the line it satisfies
+\eqref{eq:16}. In nonnegative singular frames put
+\[
+ P_*=\operatorname{diag}(1,\ldots,1,d),\qquad
+ Z_*(t)=\begin{cases}x a(P_*)&t<0,\\ I_N&t\ge0.\end{cases}
+\]
+
+\begin{lemma}[Near equality at a fixed start]\label{lem:rigidity}
+For a sequence of such paths with $\|P\|=1$, suppose
+$D\to d$, $\rho(P)\to0$ and $\mathcal J\to0$. Then, in ordered proper
+singular frames, $Z\to Z_*$ in measure on bounded intervals after the start.
+In particular
+\[
+ \int_{\log\epsilon}^\infty
+ \left|F(t,Z;K_+Z)-\mathbf1_{\{t>0\}}G_d(t)\right|d\mu(t)\ \longrightarrow\ 0,
+\]
+where $G_d$ is given by \eqref{eq:35}.
+\end{lemma}
+\begin{proof}
+Eventually $0<D<1$. Since $\rho\ge(1-\sigma_{n-1})(1-\sigma_n)$,
+the ordered matrices tend to $P_*$. In estimating the loss, use the
+exponent $q=n/(1-D)\to p$, so that the matrix lies exactly at its threshold.
+The change in $\mathcal J$ is $o(1)$ by the differentiation argument in
+Section~\ref{sec:signed} with lower limit $\log\epsilon$. Write all costs
+in the next two paragraphs at $q$.
+
+Deleting the active choices at $x<.9$ removes a contribution at most
+$-1/250$ per unit of weighted time. For $q\le2n$ this follows by mixing
+$-3/100$ and $11/500$ with full-rank weight $D\le1/2$.
+For $q\ge2n$ use Section~\ref{sec:large}. For the new schedule retain
+\[
+                    \frac1{1000}\int\chi x|Z-I_N|^2\,d\mu
+\]
+as a loss in \eqref{eq:45}, dropping the $\rho$ term. Indeed at vertices
+missing at least two directions use $|Z-I_N|\le2$ and the margin $x/200$.
+At the other vertices reserve $1/250$ of the quadratic cost
+$c_*x|U|^2/2$ from \eqref{eq:27} before optimizing. This multiplies
+$\mathcal L$ in \eqref{eq:28} by $250/249$ at most.
+
+The resulting angular cost is still strictly smaller, coefficient by
+coefficient, than the scalar loss in \eqref{eq:41} or the loss following
+\eqref{eq:53}. Indeed $.29,.38,.34,.30$ multiplied by $250/249$ are
+less than $.30,.39,.35,.45$, respectively. The common factor $1-D$
+stays positive and bounded away from zero. Hence the deleted mass, $M_e$,
+$M_f$ and the displayed integral all tend to zero. On compact time
+intervals the weights are uniformly comparable to Lebesgue measure.
+Outside any neighborhood of zero the factor $|1-x|$ is bounded below,
+so the free and active sets converge locally in measure to the reference
+sets. This proves the control assertion, also for the original path.
+
+Return to the fixed exponent $p$. Local convergence in measure and
+$|Z|\le1$ give convergence of $K_+Z$ at each fixed time after the start,
+by cutting off the exponentially decreasing future. The integrands in
+\eqref{eq:18} are bounded by $C_{n,p}(1+s^n)$ there. On the limiting path
+they vanish for $t<0$ and equal $G_d$ for $t>0$. This proves the integral
+assertion by truncation and dominated convergence along subsequences.
+\end{proof}
+
+\subsection{A common family of projections}\label{sec:common}
+At height $\tau>0$ project $v/\tau^k$ as in Section~\ref{sec:spatial},
+using one jointly measurable family for all $\tau$. This is the same
+construction on a countable exhaustion of the real line in $\log\tau$.
+At $G>0$ write $t=\log(G/\tau)$. In \eqref{eq:18} the future involves only
+smaller heights. Thus for almost every spatial point, simultaneously for
+all $T>0$, we may use
+\[
+ \mathcal B_T=G^p\int_{\log(G/T)}^\infty F(t,Z;K_+Z)\,d\mu(t).
+\]
+Only the path after the displayed lower limit enters this formula. At
+$G=0$ the value is $-\int_0^T\tau^{p-1}|Z|^2\,d\tau$.
+By the spatial cancellations in \eqref{eq:43},
+\[
+ \int\mathcal B_T\,dx=\int_0^T\tau^{p-1}
+                   \int Z:(a(Du)/\tau^k-Z)\,dx\,d\tau .
+\]
+This is nondecreasing in $T$ by \eqref{eq:3} and bounded above by
+\eqref{eq:54}. We use both signs here.
+
+Choose $\epsilon$ small enough that $F\le0$ at $s\le\epsilon$ for every
+matrix, by the signed bound following \eqref{eq:44}. In fact $F=0$ on
+free choices and $F\le-1+C_{n,p}s$ otherwise, since the future is capped.
+Hence $\mathcal B_T$ eventually decreases pointwise to a limit
+$\mathcal B_\infty$. By \eqref{eq:54} its positive part is dominated by
+$C G^p(d-D)_+$ and its negative part has uniformly bounded integral.
+Fatou gives $\mathcal B_\infty\in L^1$, and
+\[
+ \int_{\{G\le\epsilon T\}}\mathcal B_T\,dx\ \longrightarrow\
+                         \int\mathcal B_\infty\,dx
+\]
+by domination between this limit and the integrable upper bound.
+
+For $w>0$ put
+\[
+ K(w)=-\int_w^\infty G_d(t)\,d\mu(t)
+ =\frac{e^{-pw}}p
+ \left[(e^{kw}-1)(e^{jw}-1)-\tfrac A2 e^w(e^{kw}-1)^2\right]
+\]
+by \eqref{eq:47}, and put $K=0$ on $w\le0$, consistently with
+\eqref{eq:35}. For every fixed $M>1$ we claim
+\[
+ \int_{\epsilon T<G\le MT}
+ \left|\mathcal B_T+G^pK(\log(G/T))\right|dx\longrightarrow0.
+\]
+Indeed these bands have bounded $G^p\,dx$ mass by the unit interval bound.
+In this measure
+$|D-d|+\rho+|\mathcal B_\infty|/G^p$ has integral tending to zero there.
+At the fixed relative start $\log\epsilon$, the excess lies between
+$\mathcal B_\infty/G^p$ and $C(d-D)_+$, by monotonicity at small $s$ and
+\eqref{eq:54} applied pointwise. Lemma~\ref{lem:rigidity} therefore makes
+the absolute difference divided by $G^p$ tend to zero in measure on the
+bands, uniformly in the lower integration limit above $\log\epsilon$.
+Explicitly, if the ratio stayed above a positive constant at points where
+the three errors tend to zero, those points would give a sequence
+contradicting the lemma. The ratio is uniformly bounded by \eqref{eq:18},
+proving the claim.
+
+On $G>MT$, \eqref{eq:44} and $K(w)=O(e^{-hw})$ bound the integral of
+the same difference by $C T^h\int_{G>MT} G^n\le C' M^{-h}$.
+Consequently \eqref{eq:average} holds with
+$L=\int\mathcal B_\infty-\lim_{T\to\infty}\int\mathcal B_T$.
+Finally for $a=p+z$, direct integration gives
+\[
+ R(z)=\frac{k}{p}\,
+ \frac{j(2a-n)(a-1)-Ak\,a(a-k)}
+      {a(a-1)(a-k)(a-j)(a-n)} .
+\]
+On $\operatorname{Re}a=p>n$ we have $|2a-n|>|a|$,
+$|a-1|\ge|a-k|$ and $Ak<j$. Lemma~\ref{lem:recover} proves
+Theorem~\ref{thm:periodictail}.
+
+\subsection{Localization and singularity}\label{sec:singular}
+Suppose $g^{p-n}(dg^n-J)_+$ is locally integrable. For a nonnegative
+smooth compactly supported cutoff $\eta\le1$ use $u=\eta f$ on a large
+torus. The weighted error of $u$ is integrable by the determinant comparison
+in Section~\ref{sec:local}. Indeed at $G>2e$ the additional cost is at most
+$C e G^{p-1}$, with $e=|f||\nabla\eta|$ in all finite $L^a$, and
+$G\in L^q$ for $\max(n,p-1)<q<p$ by \eqref{eq:1}. At $G\le2e$ use
+$2(2e)^p$. Since $|G-\eta g|\le e$, Theorem~\ref{thm:periodictail}
+gives a limit for $\lambda^p|\{\eta g>\lambda\}|$ as well. Sandwich
+between the levels $(1\pm\delta)\lambda$ of $G$ up to an error
+$\lambda^p|\{e>\delta\lambda\}|=o(1)$, then let $\delta\downarrow0$.
+
+Write $\mu_\lambda=\lambda^p\mathbf1_{\{g>\lambda\}}\,dx$.
+For $0\le\varphi\in C_c(\Omega)$ and $0<a<b$ choose $\eta$ equal to one
+on $\{\varphi\ge b\}$ and supported in $\{\varphi>a\}$. The limit just
+proved yields
+\[
+ \limsup_{\lambda\to\infty}\mu_\lambda\{\varphi>b\}
+ \le \liminf_{\lambda\to\infty}\mu_\lambda\{\varphi>a\}.
+\]
+Thus the level masses converge except at countably many levels, by
+monotonicity. They are bounded by \eqref{eq:1} on a compact neighborhood.
+Layer cake and representation of positive functionals give vague convergence
+to a positive Radon measure $\mu_f$. Subtracting any fixed affine map
+leaves this limit unchanged, by the same sandwich argument.
+
+At almost every $x_0$ set $A=Df(x_0)$ and apply \eqref{eq:1} on balls
+centered there to $f-Ax$. The energy average tends to zero. The modified
+weighted error is locally integrable since for $g>2\|A\|$ it is bounded by
+$C_{n,p}(g^{p-n}(dg^n-J)_++\|A\|g^{p-1})$ and elsewhere by $C_{n,p}\|A\|^p$.
+Its average tends to zero too. Indeed on $g\le R$ it is bounded by
+$2(R+\|A\|)^{p-n}\|Df-A\|^n$, and for integer $R>2\|A\|$ use differentiation
+of the integrable majorants $g^{p-n}(dg^n-J)_+\mathbf1_{\{g>R\}}$
+and $g^{p-1}\mathbf1_{\{g>R\}}$, simultaneously for all such $R$.
+The open-ball lower semicontinuity of vague convergence now gives
+$\mu_f(B(x_0,r))/|B(x_0,r)|\to0$. By the differentiation theorem for
+measures, $\mu_f$ is singular.
+
+Finally, locally as measures,
+\[
+   \lim_{q\uparrow p}(p-q)g^q\,dx
+   =\lim_{T\to\infty}\frac{\min(g,T)^p}{\log T}\,dx=p\mu_f .
+\]
+Indeed layer cake against a compactly supported test reduces the two
+limits above level one to exponential and ordinary averages of the
+convergent function $\int\varphi\,d\mu_{\exp u}$ on $u\ge0$.
+This proves the assertions about the limiting measure in
+Theorems~\ref{thm:main} and~\ref{thm:error}.
+
+\section{Sharp conditions on two kinds of error}\label{sec:errors}
+
+The weighted integral in \eqref{eq:1} depends on the unknown gradient.
+We next give a criterion in terms of prescribed data. An additive error
+is measured by its distribution. A relative error is measured by its
+size at large values of $g$.
+
+For a nonnegative function $F$ let $F^*$ be its decreasing rearrangement
+on $(0,1)$ with respect to normalized volume on the ball in question.
+Thus $F^*(v)=\inf\{a\ge0:\langle\mathbf1_{\{F>a\}}\rangle\le v\}$.
+For a finite nonnegative nonincreasing function $b$ on $(0,1)$ put
+\[
+                     N(b)=\int_0^1 v^{-d}b(v)\,dv .
+\]
+In particular $N(F^*)$ is the normalized $L^{p/n,1}$ Lorentz norm.
+
+\begin{theorem}[Error bounds]\label{thm:errors}
+Let $p>n$, $d=1-n/p$, and let $\omega:(0,\infty)\to[0,\infty)$
+be finite and nonincreasing. Let $b$ be as above. Suppose that
+$f\in W^{1,n}_{\mathrm{loc}}(\Omega,\mathbb R^n)$ and that on
+$2B\Subset\Omega$ we have
+\[
+             dg^n-J\le F+g^n\omega(g),\qquad F\ge0,\quad F^*\le b ,
+\]
+where the last summand is taken as zero at $g=0$ and the rearrangement
+inequality holds almost everywhere with normalized volume on $2B$.
+For any $a>0$ and $T>0$ set $A=(\fint_{2B}g^n)^{1/n}$ and
+$W=g^n\min(g,T)^{p-n}$. Then, with $C=C_{n,p}$,
+\[
+ \begin{split}
+ &\sup_{0<\lambda\le T}\lambda^p
+       \frac{|B\cap\{g\ge\lambda\}|}{|B|}
+       +\fint_B W\operatorname{dist}(P,\mathcal R_d)\\
+ &\qquad\le C\big[A^p+a^{p-n}A^n+N(b)^{p/n}\big]\,
+       \exp\left(C\int_a^{\max(a,T)}\omega(t)\,\frac{dt}{t}\right).
+ \end{split}
+\]
+The two conditions
+\[
+             N(b)<\infty,\qquad \int_1^\infty\omega(t)\,\frac{dt}{t}<\infty
+\]
+are together necessary and sufficient for every such $W^{1,n}$ map on
+the unit ball to have the local weak endpoint. Here the hypotheses on
+the data are imposed on the entire unit ball with its normalized volume. They are also necessary
+and sufficient for all these maps to have
+$g^p\operatorname{dist}(P,\mathcal R_d)\in L^1_{\mathrm{loc}}$.
+Under these conditions the limiting measure of Theorem~\ref{thm:error}
+exists. If either condition fails, a radial homeomorphism of the ball
+fixing its boundary violates both conclusions at zero.
+\end{theorem}
+
+\begin{proof}
+For the upper estimate assume $N(b)<\infty$, the other case being
+vacuous. Put $h=p-n$. Use \eqref{eq:56}--\eqref{eq:57}. Since $\min(G,T)\le w_T$,
+\[
+ \langle F\min(G,T)^h\rangle
+       \le S(T)^{h/p}\int_0^1 b(v)v^{-h/p}\,dv
+       =S(T)^{h/p}N(b).
+\]
+Indeed $w_T^*(v)\le(S(T)/v)^{1/p}$, and the integral of a product
+increases under simultaneous decreasing rearrangement by layer cake
+and the bound on an intersection by the smaller measure.
+Absorb this term by Young's inequality. On $G>2e$, $g\ge G/2$, so after
+removing $F$ we may bound the remaining cost in \eqref{eq:57} by
+$C w_T^p\min(2,\omega(G/2))$, using $(dg^n-J)_+\le2g^n$.
+Write $\min(G,T)^h=\int_0^T h r^{h-1}\mathbf1_{\{G\ge r\}}\,dr$.
+The layers below $2a$ cost at most $C a^h\langle G^n\rangle
+\le C' a^h A^n$ by \eqref{eq:55}. On the higher layers use
+$\omega(G/2)\le\omega(r/2)$. Thus $S(T)$ plus the distance term in \eqref{eq:56} is bounded by
+\[
+ C[A^p+a^h A^n+N(b)^{p/n}]
+       +C\int_{2a}^{\max(2a,T)}\omega(r/2)S(r)\,\frac{dr}{r}.
+\]
+The right side is locally absolutely continuous and its derivative above
+$2a$ is bounded by itself times $C\omega(T/2)/T$. Integration gives the
+claimed estimate on restricting to $B$.
+
+On restriction to a subball $U$ of volume fraction $\theta$ the normalized
+rearrangement satisfies $F_U^*(v)\le b(\theta v)$ almost everywhere, and
+$N(b(\theta\,\cdot))\le\theta^{d-1}N(b)$ by substitution. With both
+conditions finite, $g$ is thus locally weak $L^p$. We claim that
+$g^{p-n}(dg^n-J)_+$ is locally integrable.
+For the additive term use the rearrangement bound again on compact
+subballs. For $g>1$ the relative term integrates on $2^i<g\le2^{i+1}$
+to at most $C\omega(2^i)$ for $i\ge0$, a summable sequence. For $g\le1$
+use the trivial defect bound. Theorem~\ref{thm:error} now applies.
+
+For necessity write $v=|x|^n$, $\alpha=1-d=n/p$, and set
+\[
+       f(x)=B(v)^{1/n}x,\qquad B(v)=v^{-\alpha}L(-\log v),\qquad L(0)=1 .
+\]
+We take $L$ locally absolutely continuous with $0\le L'/L\le d/2$.
+Then $g^n=B(v)$, $D=d-L'/L$, by the radial and tangential derivatives.
+Setting $f(0)=0$ gives a homeomorphism fixing the boundary, since
+the radial logarithmic derivative is between $d/2$ and $d$.
+The bound $B(v)\le v^{-1+d/2}$ gives finite energy, and the derivative
+extends weakly across zero by integration on punctured balls.
+The normalized volume coordinate $v$ is uniform. At height $\lambda=g$
+on the sphere $v=e^{-y}$ the normalized weak quantity is $L(y)^{p/n}$.
+Moreover the distance is $L'/L$ by the smallest singular value, so
+\[
+ \fint_{\{|x|<1\}}g^p\operatorname{dist}(P,\mathcal R_d)
+  =\int_0^\infty L^{p/n-1}L'\,dy
+  =\frac np\big(L(\infty)^{p/n}-1\big).
+\]
+Thus unbounded $L$ gives both failures locally at zero.
+
+If $N(b)=\infty$, set $c(y)=e^{-\alpha y}b(e^{-y})$ for $y>0$ and
+$L(y)=1+\int_0^y\min(c(z),d/2)\,dz$. Then
+$dg^n-J=e^{\alpha y} L'(y)\le b(v)$, so we may take $F=dg^n-J$
+and omit the relative error. The rearrangement is bounded by $b$ almost everywhere. The integral of $c$ diverges.
+If $\int_0^\infty\min(c,d/2)$ were finite, we would have $c(y)\to0$:
+any value at least $\delta>0$ persists at size at least
+$\delta e^{-\alpha}$ throughout the next unit interval by monotonicity of
+$b$. Thus the two integrals would have identical tails. Here $b$ is
+assumed finite on $(0,1)$, so $c$ is bounded on bounded intervals.
+This proves divergence of $L$.
+
+If the integral of $\omega$ diverges, take $F=0$ and
+\[
+ L(y)=\exp\left(\int_0^y\min(d/2,\omega(e^{z/n}))\,dz\right).
+\]
+Then $g\le e^{y/n}$ and $L'/L\le\omega(g)$. Once again $L$ is unbounded.
+\end{proof}
+
+For example, among classes of additive data closed under rearrangement and
+passage to smaller nonnegative functions, $L^{p/n,1}$ is the largest
+class guaranteeing the two estimates locally. This is a statement about
+\emph{all} maps allowed by a majorant. A particular map can satisfy the
+endpoint with a rougher majorant.
 
 \section{Sharpness and the role of the error weight}\label{sec:optimality}
 
-Fix $0<d<1$, $p=n/(1-d)$ and $r=|x|$. In each example set $f(0)=0$ and
+Fix $0<d<1$, $p=n/(1-d)$ and $r=|x|$. In the next three examples set $f(0)=0$ and
 $f(x)=a(r)x$ on a sufficiently small ball. The tangential stretches are
 $a(r)$ and the radial stretch is $a(r)+ra'(r)$. In every case the latter
 is positive and no larger than $a(r)$, so $g=a(r)$ and
@@ -1583,11 +2089,378 @@ But $g$ decreases with $r$ and $r^n g(r)^p=L^{bp}\to\infty$.
 Thus the weak endpoint can fail under this unweighted assumption.
 The weighted error in Theorem~\ref{thm:error} is infinite in this example.
 
+\subsection{When does a gap force the limit to vanish?}
+Suppose the outer inequality holds with $K=1/d$. Let $\psi$ be finite,
+nonnegative and nonincreasing on $[1,\infty)$. Assume
+$\operatorname{dist}(P,\mathcal R_d)\ge\psi(g)$ for almost every point
+with $g$ sufficiently large. This forces $\mu_f=0$ for every such map
+exactly when
+\[
+                       \int_1^\infty \psi(t)\,\frac{dt}{t}=\infty .
+\]
+Indeed, if $\mu_f(\varphi)>0$ for a nonnegative compactly supported
+continuous test, then
+\[
+ \lim_{i\to\infty}2^{ip}\int_{\{2^i<g\le 2^{i+1}\}}\varphi\,dx
+                    =(1-2^{-p})\mu_f(\varphi)>0.
+\]
+The distance estimate forces $\sum_{i\ge0}\psi(2^{i+1})<\infty$.
+
+Conversely, if the integral is finite, take $\alpha=1-d$ and $L\ge1$
+large enough that $\psi(L)\le\alpha/2$. On the unit ball set
+$f(x)=a(|x|)x$ with $a$ the inverse of
+\[
+                 r(u)=\exp\left(-\int_L^u\frac{dt}{t(\alpha-\psi(t))}\right)
+                              \quad(u\ge L).
+\]
+The change of variables is locally bi-Lipschitz away from the center.
+Thus $1+ra'/a=d+\psi(a)$ almost everywhere, $g=a$, and the distance is
+$\psi(g)$. Since $a(r)\le Lr^{-\alpha}$, the map extends across zero
+as before and has finite $n$-energy. But
+\[
+ \lim_{u\to\infty}u^p r(u)^n
+   =L^p\exp\left(-p\int_L^\infty
+                  \frac{\psi(t)}{\alpha-\psi(t)}\,\frac{dt}{t}\right)>0 .
+\]
+The limit measure has an atom at zero. In the divergent case vanishing
+need not imply strong integrability, as shown by the logarithmic
+distance example with $0<bp\le1$ and $\psi(t)$ a sufficiently small
+positive multiple of $1/\log(et)$ at large $t$, since
+$b\log(eg)/\log(e/r)\to b(1-d)$.
+
+\subsection{Atomic and diffuse limits}\label{sec:examples}
+For the critical stretch above, $\mu_f=|B(0,1)|\,\delta_0$ in the unit
+ball. We give a contrasting example in which the limiting measure gives
+zero mass to every set of Hausdorff dimension less than $n$. Its
+singularity follows from Section~\ref{sec:singular}.
+
+Start with the identity on the unit ball, called the core of generation
+zero. Fix $c>1$, set $\delta=c^{-p/n}$, and suppose that on every core
+of generation $m-1$ the current map is a translation plus $c^{m-1}x$.
+Fill each such core up to measure zero with disjoint open balls of
+radii at most $e^{-m^2}$ whose closures are inside the core, by the
+Vitali covering theorem. In each filling ball precompose the current
+similarity with the rescaled copy of the boundary-fixing map
+\[
+                       x\longmapsto \min(c,|x|^{d-1})x .
+\]
+The concentric ball of relative radius $\delta$ is a new core. Leave
+the annuli unchanged at all later stages. The total core volume at
+generation $m$ is $c^{-mp}|B(0,1)|$.
+
+The construction gives a homeomorphism of the closed ball fixing the
+boundary. Indeed, at each stage both the map and its inverse are uniform
+limits of the modifications on finitely many filling balls. The balls
+have disjoint interiors, their radii tend to zero in any enumeration,
+and the images are balls with radii multiplied by $c^{m-1}$. The changes
+of the map and its inverse at stage $m$ are therefore bounded in uniform
+norm by $2c^{m-1}e^{-m^2}$ and $2e^{-m^2}$ respectively. Both series
+converge, so the limits are continuous and mutually inverse.
+
+Each change is a sum of zero-trace perturbations on disjoint balls.
+Extending them by zero, the sum converges in $W^{1,n}$ by disjointness
+and the uniform derivative bound at that stage. The $n$-th power of
+the norm of the derivative change is at most
+$C c^{mn}c^{-(m-1)p}$, so the changes are summable in $W^{1,n}$ by
+Poincar\'e and $p>n$. Almost every point eventually belongs to a fixed
+annulus. The limit map therefore has outer distortion $1/d$ and
+$P\in\mathcal R_d$ almost everywhere.
+
+For $c^{m-1}\le\lambda<c^m$, the part of $\{g>\lambda\}$ in each
+generation-$m$ filling ball has relative volume
+$(\lambda/c^{m-1})^{-p}$, including its entire new core up to null sets.
+There is no other contribution. Thus the total scaled volume is
+$|B(0,1)|$ for every $\lambda\ge1$. More generally, for each fixed
+generation-$i$ core $C$ the scaled volume in $C$ is $c^{ip}|C|$ at all
+$\lambda\ge c^i$, by the same count in its descendants.
+The closed first-generation cores are disjoint compact subsets of the
+unit ball. The limiting mass of each closed core is at least its stated
+scaled volume by vague convergence, and these volumes sum to $|B(0,1)|$.
+Testing inside the unit ball gives the reverse total bound. The same
+argument at every generation proves equality of all these masses and
+concentration on the union of the closed cores of each generation.
+
+For $e^{-m^2}\le r<e^{-(m-1)^2}$, every generation-$m$ core meeting a
+ball of radius $r$ lies in the concentric ball of radius $3r$. Hence
+$\mu_f(B(x,r))\le C_n c^{mp}r^n$. For each $0<s<n$ this is
+$O_s(r^s)$ as $r\downarrow0$. Covering by balls gives the claimed
+vanishing on sets of dimension less than $n$. Thus even the exact
+distribution of the critical stretch permits a diffuse singular limit
+of full Hausdorff dimension.
+
+\section{The singular term in a critical energy}\label{sec:energy}
+
+In the plane Astala, Faraco, Guerra, Koski and Kristensen proved local
+lower semicontinuity of the critical Burkholder energy along locally
+uniformly convergent $K$-quasiregular maps when the limit lies in
+$W^{1,p}_{\mathrm{loc}}$, $p=2K/(K-1)$. They asked whether the automatic
+weak-$L^p$ bound on the derivative of the limit suffices
+\cite[after Theorem~1.5]{afgkk}. A capped stretch gives a negative
+answer. We prove that subtracting the singular measure of
+Theorem~\ref{thm:main} from the energy restores lower semicontinuity.
+The coefficient is uniquely determined.
+
+\subsection{The energy and the two tests for its coefficient}
+
+Let $n=2k\ge2$, $p>n$, $h=p-n$ and $d=h/p$. For a matrix $A$ take the
+two normalized lists of middle minors $a,b$ from
+Section~\ref{sec:minors} and put
+\[
+ U=\tfrac12(|a+b|+|a-b|),\qquad
+ V=\tfrac12(|a+b|-|a-b|),\qquad S=U^{1/k}.
+\]
+Then $UV=J=\det A$, $U\ge\max(|a|,|b|)$, $|V|\le\min(|a|,|b|)$.
+Also $S\le g=\|A\|_{\mathrm{op}}$, trivially if $U=0$. Otherwise
+$U+V=|a+b|\le g^k+J/g^k$ for $g>0$ by the two-factor bounds of
+Section~\ref{sec:minors}, and $u+J/u$ increases for positive $u\ge\sqrt{|J|}$.
+At $A/g\in\mathcal R_d$ we have equality, since each complementary pair
+has normalized sum $1+d$. In the plane $S=g$ for every matrix. Define
+\[
+                  E_p(A)=-\frac pn S^h(J-dS^n).
+\]
+For $n=2$ this is precisely the sign and normalization of
+\cite[(1.13)]{afgkk}. In higher even dimensions the size $S$ in the
+energy can be strictly smaller than the operator norm.
+
+\begin{theorem}[Critical lower semicontinuity]\label{thm:critical}
+Suppose $n=2k\ge2$ and $f_i,f$ are continuous $W^{1,n}_{\mathrm{loc}}$
+maps satisfying the outer bound with $K=1/d$, with $f_i\to f$ locally
+uniformly. Then $E_p(Df)\in L^1_{\mathrm{loc}}$ and for every
+$0\le\varphi\in C_c(\Omega)$,
+\[
+ \int \varphi E_p(Df)\,dx-\int\varphi\,d\mu_f
+ \le\liminf_i\left(\int\varphi E_p(Df_i)\,dx-\int\varphi\,d\mu_{f_i}\right).
+\]
+Among constant multiples of the subtracted measure only coefficient
+one works for all such sequences.
+\end{theorem}
+
+First, on the unit ball take $f_i(x)=\min(i,|x|^{d-1})x$. The maps
+converge uniformly to the critical stretch, whose energy density is zero
+and whose tail measure is $|B(0,1)|\delta_0$. Each $f_i$ has zero tail
+measure, but its energy density is $-i^p$ on the ball of radius
+$i^{-p/n}$ and zero elsewhere. This forces the coefficient to be at
+least one. It also disproves the uncorrected inequality on every smaller
+concentric ball, even in dimension two.
+
+In the reverse direction fill the unit ball up to a null set by disjoint
+balls of radii at most $1/i$ and insert the uncapped critical stretch in
+each, rescaled to fix its boundary. The resulting maps converge uniformly
+to the identity. They are continuous Sobolev maps by the disjoint-ball
+argument in Section~\ref{sec:examples}, since the energies of order $n$
+are proportional to the ball volumes. Their critical density is zero.
+For each $i$ the tail measure places the volume of each ball at its
+center, by scaling and dominated convergence of the sum over balls.
+These measures tend vaguely to volume, whereas $E_p(I)=-1$ and
+$\mu_{\mathrm{id}}=0$. Thus the coefficient is at most one.
+
+\subsection{A finite truncation at an affine map}
+For $t,T>0$ write
+\[
+ P_t(A)=(U-t^k)_+(V-t^k),\quad
+ c=\frac{ph(h+k)}{nk},\qquad
+ I_T(A)=c\int_0^T t^{h-1}P_t(A)\,dt .
+\]
+This uses the planar truncation of \cite[Theorem~1]{agazzi} in the
+form of the determinant minus the scaled integrand there. The projection
+with constant background also occurs in \cite[Lemma~2.2]{hkl}.
+We give the short argument needed for the middle minors.
+
+For constant $A_0$ and periodic $v\in W^{1,n}$ we claim
+\[
+                     \fint P_t(A_0+Dv)\le P_t(A_0).
+\]
+All minors have the corresponding constant minors as means by expansion
+and approximation. Write $L=t^k$ and use subscript zero for data at
+$A_0$. If $U_0\ge L$, use
+$P_t\le J-L|a+b|+L^2$, with equality at $A_0$, and Jensen's inequality.
+
+If $U_0<L$ then $|a_0|<L$. Project a potential of $a-a_0$ as in
+Lemma~\ref{lem:projection}, imposing $|a_0+dw|\le L$.
+For $z=a_0+dw$ we still have $z=a$ or $|z|=L$ almost everywhere
+and $\int z\cdot(a-z)\ge0$. Indeed the constant has no effect on the
+translation tests or on the integral since $a-z$ has zero mean. In the
+saturation proof use the oscillation of $z$ about its value at the
+Lebesgue point. For the final scaling, contraction of the potential by
+$(L-|a_0|)/(L-|a_0|+C'\gamma_0)$ contracts the field towards $a_0$
+and restores the cap at the same order of cost.
+
+Now $\int (J-z\cdot b)=0$ by closedness and coclosedness. Where $z=a$,
+$V\le |a|\le L$ implies $P_t\le0$. Where $|z|=L$ use
+\[
+ P_t\le J-L|a+b|+L^2\le J-z\cdot b-z\cdot(a-z).
+\]
+This proves the claim. In particular it holds for $I_T$ in place of
+$P_t$. Taking $A_0=0$ shows that for the gradient of a periodic map
+the integral of $I_T$ is nonincreasing in $T$.
+
+\subsection{Passage to the critical exponent}
+
+Put $I_\infty=-E_p$. For $S>0$ let $D'=J/S^n$ and
+$z=\min(1,T/S)$. The integral defining $I_T$ is exactly
+$cS^p z^h H_{D'}(z)$ from Section~\ref{sec:simpleproof}. Thus
+$I_T=I_\infty$ at $S\le T$ (both vanish at $S=0$), and everywhere
+\[
+ I_T(A)=cS^p K_0(\log(S/T)) + \theta_T(A) I_\infty(A),
+ \qquad
+ K_0(w)=\frac1p\mathbf1_{\{w>0\}}e^{-hw}(1-e^{-kw})^2 ,
+\]
+where the first summand is zero at $S=0$. Here
+$\theta_T=z^h(1/h-z^k/(h+k))h(h+k)/k$ for $S>0$, and is one otherwise.
+It is uniformly bounded and tends to one.
+
+Let $0\le\eta\in C_c^\infty(\Omega)$. For either field
+$A=\eta Df$ or $A=D(\eta f)$, extended by zero, we have
+\[
+                   \lim_{T\to\infty}\int I_T(A)
+            =\int I_\infty(A)+\int\eta^p\,d\mu_f .
+\]
+To verify this, first note that $|S(A)^p-(\eta g)^p|$ and
+$|I_\infty(A)|$ are integrable, where $g=\|Df\|_{\mathrm{op}}$.
+For $A=\eta Df$ both are bounded by $C(\eta g)^p$ times the distance in
+Theorem~\ref{thm:main}. Indeed the functions of the normalized matrix
+are Lipschitz and vanish on the orbit after taking the indicated
+differences. For the cutoff derivative use
+\[
+ |I_T(A)-I_T(B)|\le C\min(T,M)^h M^{n-1}\|A-B\|_{\mathrm{op}},
+ \qquad M=\max(\|A\|_{\mathrm{op}},\|B\|_{\mathrm{op}}).
+\]
+This follows by multilinearity in the two lists in $P_t$ for $t\le M$,
+and vanishing above $M$. It holds also at $T=\infty$, and the same
+bound at infinity holds for $S^p=U^{p/k}$. The extra derivative is
+bounded, so only a local moment of order $p-1$ is needed.
+
+It follows that $\lambda^p|\{S(A)>\lambda\}|\to\int\eta^p\,d\mu_f$.
+Indeed for $\eta g$ this follows by approximating $\eta$ by step
+functions on positive level bands with $\mu_f$-null boundaries,
+using the local weak bound for the lowest band. An integrable difference
+of $p$-th powers leaves this limit unchanged, by comparison at
+$(1\pm\delta)\lambda$ and the vanishing weak $L^1$ tail of the
+difference. Hence the images of $S^p\,dx$ on $\{S>0\}$ by $\log(S/T)$
+tend vaguely to $p(\int\eta^p\,d\mu_f)\,dw$, by taking differences
+of tails for the unweighted distribution on bounded log intervals
+and multiplying by the exponential weight. The unit interval masses
+are uniformly bounded. Since
+\[
+   cp\int K_0=c\left(\frac1h-\frac2{h+k}+\frac1p\right)=1,
+\]
+integration against $K_0$ and dominated convergence in the term with
+$\theta_T$ give the formula.
+
+\begin{proof}[Proof of Theorem~\ref{thm:critical}]
+Set $A_i=\eta Df_i$, $B_i=D(\eta f_i)$. On any fixed compact subset
+the gradients are bounded uniformly in $L^q$ for $n<q<p$. Indeed, for
+a smooth nonnegative cutoff $\chi$ the outer inequality and integration
+of the determinant by parts in one row give
+\[
+ \int \chi^n g_i^n\le C\int \chi^{n-1}g_i^{n-1}|f_i||\nabla\chi|,
+ \qquad g_i=\|Df_i\|_{\mathrm{op}} .
+\]
+The identity passes by Sobolev approximation. Apply H\"older, local
+uniform boundedness and Theorem~\ref{thm:main}.
+
+Take $q>\max(n,p-1)$ below $p$. By monotonicity on the torus applied
+to $B_i$ and the limit formula,
+\[
+          \int I_\infty(B_i)+\int\eta^p\,d\mu_{f_i}\le\int I_T(B_i).
+\]
+The difference $I_\infty-I_T$ vanishes on the norm ball of radius $T$
+and has the Lipschitz bound above at infinity. Replacing $B_i$ by $A_i$
+costs at most
+\[
+ C\int_{\operatorname{supp}\eta\cap\{g_i>c_\eta T\}}g_i^{p-1}
+ \le C'(c_\eta T)^{p-1-q}\sup_j\int_{\operatorname{supp}\eta}g_j^q=o(1)
+\]
+uniformly in $i$ as $T\to\infty$. Indeed the extra derivative is
+uniformly bounded and supported on $\operatorname{supp}\nabla\eta$.
+
+For fixed $T$ we have
+\[
+                   \limsup_i\int I_T(A_i)\le\int I_T(\eta Df).
+\]
+For details, partition a neighborhood of the support into small cubes
+inside a fixed compact subset. Replace $\eta$ and $Df$ by their cube
+averages $\eta_Q$ and $F_Q$ in
+$\eta(Df+D(f_i-f))$. The integral error tends to zero uniformly in $i$
+by the finite-$T$ Lipschitz bound, uniform continuity of $\eta$, and
+convergence in $L^n$ of the averages of $Df$ by smooth approximation.
+On each cube cut off $f_i-f$ to zero in a boundary layer of relative
+width $\epsilon$, with cutoff gradient at most $C/(\epsilon\,\mathrm{side}(Q))$.
+For fixed cubes and $\epsilon$ the derivative falling on this cutoff
+tends uniformly to zero. The remaining change costs $O_T(\epsilon^{1-n/q})$
+in total by the $L^q$ bound and $|I_T(A)|\le C T^h\|A\|^n$.
+The affine inequality bounds the modified integral on $Q$ by
+$|Q|I_T(\eta_Q F_Q)$. Take the upper limit in $i$, then let $\epsilon$
+and finally the mesh tend to zero. This proves the fixed-$T$ assertion.
+
+Letting $T\to\infty$ now proves the theorem for $\varphi=\eta^p$ by
+homogeneity and the limit formula. Such tests approximate all nonnegative
+continuous compactly supported tests uniformly on a fixed compact
+neighborhood by smoothing their $p$-th roots. The positive measures
+$-E_p(Df_i)\,dx+\mu_{f_i}$ have uniformly bounded mass there, by the
+estimate just proved with a larger cutoff. This gives the result.
+\end{proof}
+
+In particular the usual uncorrected inequality holds on relatively
+compact open sets whose boundaries have zero volume whenever $\mu_f=0$.
+Indeed bound their masses for $-E_p(Df_i)\,dx$ by continuous tests from
+above and use the theorem. This includes $Df\in L^p_{\mathrm{loc}}$
+and also the vanishing weak tail without a strong moment.
+
+\subsection{Maximal mass and the distribution at finite levels}
+
+Here the affine inequality gives a way to recognize the extremal
+distribution of \cite[Theorem~1.2]{hkl} from its tail alone in even
+dimensions. Let $\Omega$ be bounded and open, let $f-A_0x\in
+W^{1,n}_0(\Omega,\mathbb R^n)$ and extend $f$ by $A_0x$ outside
+$\Omega$. Assume the outer inequality for the extension, denoted by
+$\bar f$.
+
+\begin{proposition}\label{prop:mass}
+For $n=2k\ge2$ we have
+\[
+             \mu_{\bar f}(\overline\Omega)+\int_\Omega -E_p(Df)\,dx
+                            \le -|\Omega|E_p(A_0).
+\]
+For $A_0=I$ the equality $\mu_{\bar f}(\overline\Omega)=|\Omega|$
+holds if and only if $|\{x\in\Omega:g(x)>\lambda\}|=|\Omega|\lambda^{-p}$
+for every $\lambda\ge1$.
+\end{proposition}
+\begin{proof}
+Periodize $\bar f-A_0x$ in a cube containing $\overline\Omega$ in its
+interior. The affine inequality makes
+$|\Omega|I_T(A_0)-\int_\Omega I_T(Df)$ nonnegative and nondecreasing
+in $T$. Apply the limit formula with $\eta=1$ near $\overline\Omega$,
+subtracting the exterior contribution, which stabilizes at finite
+height. This proves the bound, since the tail measure is supported
+on $\overline\Omega$. Its total mass is the limit of the scaled tail
+on $\Omega$ by the same cutoff. This gives one implication.
+
+Conversely, suppose $A_0=I$ and the mass is $|\Omega|$. Then $E_p(Df)=0$
+almost everywhere by its sign, and the nondecreasing difference above
+vanishes identically. Where $g>0$ we must have $S=g$ and $J=dg^n$
+since $J\ge dg^n\ge dS^n$. Thus $U=g^k$ and $V=dg^k$. By continuity
+in $t$ the affine comparison is an equality for every $P_t$. For $t\ge1$
+its right side is zero. Put $y=t^k$ and $H(y)=\int_\Omega(g^k-y)_+^2$.
+Expanding the second factor in $P_t$ gives
+\[
+                 dH(y)+(1-d)yH'(y)/2=0\qquad(y\ge1).
+\]
+Thus $H$ is proportional to $y^{-2d/(1-d)}$. Its second right derivative
+is $2|\{x\in\Omega:g^k>y\}|$ by dominated convergence. This gives the
+power $\lambda^{-p}$ with the constant fixed by the limiting mass.
+\end{proof}
+
 \clearpage
 \appendix
 \section{Trace replacement and its limitations}\label{sec:replacement}
 
 These appendices compare the projection argument with other approaches.
+They are logically independent of the proof of the main theorems in the
+sense that no appendix is used in that proof. The weaker gradient conclusions
+in Appendices~\ref{sec:preliminary}--\ref{sec:transfer} describe the reach of
+alternative methods. The field theorem and the restrictions on periodic
+profiles concern classes larger than gradients.
 Appendix~\ref{sec:replacement} examines replacement on a discarded set.
 Appendix~\ref{sec:preliminary} records what the separate scalar profiles prove.
 Appendices~\ref{sec:auxiliary}--\ref{sec:transfer} study a larger class of
@@ -3028,8 +3901,8 @@ statement about closed three-forms.
 
 \subsubsection*{The trajectory selected by the scalar maximum}
 
-Here $q=1/4$, $c=1/2$, $\sqrt{uv}=3d$ and $x_0=8d$. At a matrix with singular values
-$G,G,G,G,dG$, $G>0$, let $a,b$ be the normalized three-minors and signed dual two-minors. At
+Here $q=1/4$, $c=1/2$, $\sqrt{uv}=3d$ and $x_0=8d$. At a matrix with positive determinant
+and singular values $G,G,G,G,dG$, $G>0$, let $a,b$ be the normalized three-minors and signed dual two-minors. At
 $t_0=x_0^{1/5}G$ put
 \[
  E=\lambda a/t_0^3,\quad H=b/(\lambda t_0^2),\quad U=E+H .
@@ -3235,7 +4108,10 @@ endpoints. This property of having only interior maximizers persists locally by 
 compactness. The limiting path must follow the free differential equation up to time zero.
 
 At $(E,H)$ the upper radius one is the unique maximizer, with zero first and strictly negative
-second derivative by strict concavity in \eqref{eq:83} at its positive maximum. Write
+second derivative. Indeed at $x_0$ the expression in braces in
+\eqref{eq:83} and its first derivative vanish, while $N_\lambda''(x_0)<0$
+by Section~\ref{sec:fields}. The scale $x$ has nonzero derivative with
+respect to the radius in \eqref{eq:82} there. Write
 \[
  \Gamma=|A+B|-1-A\cdot B+q(1-\widehat C\cdot A),
             \qquad \widehat C=(A+B)/|A+B|.
@@ -4425,11 +5301,29 @@ In \texttt{verify.py}, the functions \texttt{symbolic\_core} and
 rationals. They check the displayed scalar expansions including \eqref{eq:18}, \eqref{eq:24},
 \eqref{eq:30}, \eqref{eq:35}--\eqref{eq:37}, \eqref{eq:39}, \eqref{eq:47}, the final subtraction
 in \eqref{eq:53}, and the identities used in \eqref{eq:11}. In Section~\ref{sec:early} the
-multipliers on the four polynomial rows are respectively $400,160000,600,360000$. In
-Section~\ref{sec:scalar} direct expansion independently checks the 13 and 6 positive
-coefficients obtained by interpolation. The checks of \eqref{eq:18} and \eqref{eq:24} concern
+multipliers on the four polynomial rows are respectively $400,160000,600,360000$. The function
+\texttt{tail\_kernels} checks the two rational transforms in
+Section~\ref{sec:limit}, the numerical reserve in Lemma~\ref{lem:rigidity},
+the endpoint comparisons for \eqref{eq:38} and the normalization of
+the singular term in Theorem~\ref{thm:critical}. The checks of \eqref{eq:18} and \eqref{eq:24} concern
 the algebra after taking adjoints. The adjoint and integrability statements themselves are
 analytic.
+
+Here is an independent certificate for the curved boundaries in
+Section~\ref{sec:scalar}, with $L_2,L_3$ as there. Set
+$(x,d)=(z^a,z^{-b})$ with $(a,b)=(2,5)$ or $(1,2)$. The intervals $[l,u]=[1.14,1.42]$ and
+$[1.4,2]$ cover the respective boundary parts. The coefficients of
+\[
+              (1+t)^{2b+a} z^{2b} L_i,\qquad
+                   z=(l+ut)/(1+t)
+\]
+are all positive. To see this, compute the displayed
+expression at integers $0,\ldots,2b+a$. Starting with this vector $v$ and polynomial $P=0$, for
+$m=0,\ldots,2b+a$ add
+$v_0\prod_{i=0}^{m-1}(t-i)/m!$ to $P$, then replace $v$ by its consecutive forward differences.
+This gives the polynomial by interpolation, with respectively 13 and 6 positive coefficients.
+The function \texttt{late} in \texttt{verify.py} checks each coefficient over the rationals.
+The function \texttt{polynomial\_certificates} also checks them by direct expansion.
 
 The Fourier tests expand products of two closed coordinate-wedge modes and a gradient mode at
 frequencies summing to zero. In dimensions five, seven and nine, \texttt{mixed\_determinants}
@@ -4450,7 +5344,7 @@ test of the cross-scale comparison the last free gap ends at $yt^4$ with
 $y\le1$. Thus the squared cap is checked up to $t^{8k}|a|^2\le1$.
 There are 216 such schedules. The analytic argument is independent of these finite tests.
 
-\section*{Author contributions and AI disclosure}
+\section*{Author contributions and use of AI}
 Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
 
 \begin{thebibliography}{9}
@@ -4465,11 +5359,49 @@ and Hang Yang.
 the Beurling--Ahlfors transform}. Preprint, 2026.
 \href{https://arxiv.org/abs/2609.28311v2}{arXiv:2609.28311v2}.
 
+\bibitem{astala}
+Kari Astala.
+\emph{Area distortion of quasiconformal mappings}.
+Acta Mathematica \textbf{173} (1994), 37--60.
+\href{https://doi.org/10.1007/BF02392568}{doi:10.1007/BF02392568}.
+
+\bibitem{afgkk}
+Kari Astala, Daniel Faraco, Andr\'e Guerra, Aleksis Koski and Jan Kristensen.
+\emph{Lower semicontinuity, Stoilow factorization and principal maps}.
+Communications on Pure and Applied Analysis \textbf{23} (2024), 1608--1645.
+\href{https://doi.org/10.3934/cpaa.2024069}{doi:10.3934/cpaa.2024069}.
+We use the numbering of
+\href{https://arxiv.org/abs/2401.16138v3}{arXiv:2401.16138v3}.
+
+\bibitem{aips}
+Kari Astala, Tadeusz Iwaniec, Istv\'an Prause and Eero Saksman.
+\emph{Burkholder integrals, Morrey's problem and quasiconformal mappings}.
+Journal of the American Mathematical Society \textbf{25} (2012), 507--531.
+\href{https://arxiv.org/abs/1012.0504}{arXiv:1012.0504} (equation numbering).
+
+\bibitem{cz}
+Yongjin Chen and Yibin Zhong.
+\emph{Sharp higher integrability under an outer dilatation bound}.
+\href{https://github.com/ChenDuan01/gehring-outer-dilatation}{Preprint and verification materials},
+December 24, 2026.
+
+\bibitem{cgt}
+Efstathios K. Chrontsios Garitsis and Jeremy T. Tyson.
+\emph{Quasiconformal distortion of the Assouad spectrum and classification of polynomial spirals}.
+Bulletin of the London Mathematical Society \textbf{55} (2023), 282--307.
+\href{https://arxiv.org/abs/2112.02620v3}{arXiv:2112.02620v3}.
+
 \bibitem{dko}
 Anna Dole\v{z}alov\'a, Ilmari Kangasniemi and Jani Onninen.
 \emph{Mappings of generalized finite distortion and continuity}.
 Journal of the London Mathematical Society \textbf{109} (2024), e12835.
 \href{https://doi.org/10.1112/jlms.12835}{doi:10.1112/jlms.12835}.
+
+\bibitem{hkl}
+Ti Ren Huang, Bian Yao Kai and Xin Yu Li.
+\emph{Sharp Higher Integrability and Extremal Distributions for Mappings of Bounded Distortion}.
+Preprint, \href{https://arxiv.org/abs/2612.42134v1}{arXiv:2612.42134v1},
+submitted December 25, 2026.
 
 \bibitem{zhang}
 Shuo Zhang.

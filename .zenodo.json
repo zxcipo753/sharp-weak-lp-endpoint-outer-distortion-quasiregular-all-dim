@@ -2,7 +2,7 @@
   "title": "Sharp weak-L^{p_*} endpoint and operator-distance stability for outer-distortion quasiregular maps in all dimensions n ≥ 3",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publication_date": "2026-12-28",
   "creators": [
     {
@@ -14,18 +14,20 @@
       "orcid": "0009-0009-2486-2485"
     }
   ],
-  "description": "<p>For every dimension n ≥ 3 and outer distortion bound K > 1, we establish the local weak endpoint at p_* = nK/(K−1) and a weighted estimate for the first power of the operator distance from the extremal rotation orbit. No injectivity assumption is required. In odd dimensions n = 2k+1 ≥ 5, a mixed exterior product pairs projections at two different scales with a gradient row. The accompanying program checks finite algebraic identities and examples using exact arithmetic.</p>",
+  "description": "<p>For n ≥ 3 and K &gt; 1, let g be the operator norm of the derivative of a locally W^{1,n} map with g^n ≤ K det Df. At p_* = nK/(K−1) the scaled gradient tails converge locally to a singular measure. We prove the sharp weak endpoint and a weighted operator-distance estimate without injectivity. We characterize the additive and relative error bounds that preserve both estimates. The singular measure gives the unique scalar correction restoring lower semicontinuity of the planar critical Burkholder energy, with a middle-minor analogue in even dimensions.</p><p>The source revision adds the limiting measure, error criteria and critical energy results to the first release. The verification program checks finite algebraic identities and examples by exact arithmetic.</p>",
   "keywords": [
     "quasiregular maps",
     "outer distortion",
     "higher integrability",
     "weak endpoint",
     "operator-distance stability",
-    "exterior forms"
+    "exterior forms",
+    "critical tail measures",
+    "Burkholder energy"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/zxcipo753/sharp-weak-lp-endpoint-outer-distortion-quasiregular-all-dimensions",
+      "identifier": "https://github.com/zxcipo753/sharp-weak-lp-endpoint-outer-distortion-quasiregular-all-dim",
       "relation": "isSupplementedBy",
       "resource_type": "software"
     }

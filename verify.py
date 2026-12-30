@@ -674,6 +674,53 @@ class Polynomial(dict):
         return v
 
 
+def tail_kernels():
+    """Clear the denominators of pR(z) in the critical-tail argument."""
+    a, k, A = map(Polynomial, "akA")
+    j, n = k + 1, 2 * k + 1
+    # The five exponentials in 2p K(w), after factoring out exp(-p w).
+    powers = [n, j, k, 1, 0]
+    coeffs = [2 - A, 2 * A - 2, -2, -A, 2]
+    assert sum(coeffs) == Polynomial(0)
+    two_p_num = sum(
+        c * prod([a - t for l, t in enumerate(powers) if i != l], start=Polynomial(1))
+        for i, c in enumerate(coeffs)
+    )
+    assert two_p_num == 2 * k * (j * (2 * a - n) * (a - 1) - A * k * a * (a - k))
+    # Here a represents z+h, with d=h/(n+h) and m(1+b)=bn.
+    for m, b, n in [(2, 2, 3), (k, 1, 2 * k)]:
+        assert Polynomial(m * (1 + b)) == Polynomial(b * n)
+        one_scale = (a + m) * (a + n) - (1 + b) * a * (a + n) + b * a * (a + m)
+        assert one_scale == Polynomial(m * n)
+
+    # Even-dimensional critical energy. With p=h+2k and n=2k,
+    # c(1/h - 2/(h+k) + 1/p) = 1 and c k/[h(h+k)] = p/n.
+    h = Polynomial("h")
+    p, n = h + 2 * k, 2 * k
+    assert (h + k) * p - 2 * h * p + h * (h + k) == n * k
+    D = Polynomial("D")
+    # H_D(1) = k(D-h/p)/[h(h+k)].
+    assert D * (h + k) * p - (D + 1) * h * p + h * (h + k) == k * (p * D - h)
+
+    # The quadratic reserve for near equality, in hundredths for the four comparisons.
+    assert Q(1, 250) * Q(1, 2) / 2 == Q(1, 1000)
+    assert Q(1, 200) >= 4 * Q(1, 1000)
+    assert (Q(-3, 100) + Q(11, 500)) / 2 == -Q(1, 250)
+    for cost, loss in zip((29, 38, 34, 30), (30, 39, 35, 45)):
+        assert 250 * cost < 249 * loss
+
+    # Endpoints of the concave lower bounds for (38).
+    for v in [Q(0), Q(1)]:
+        q = Q("2.5") + Q("1.875") * v + Q(".2") * v**2
+        assert Q(".78") - Q(".30") * v - Q("1.5") / q > Q(".152")
+    assert Q("5.66") ** 2 > 32
+    assert -Q(8, 35) + Q(18, 35) / Q("5.66") > -Q(".138")
+    for v in [Q(".4"), Q(1)]:
+        assert Q(".62") + (1 + v) / 7 - v / 3 - 4 / (3 * (2 + v)) > Q(".126")
+    assert Q(6, 49) * Q("1.26") * Q(3, 4) < Q(".116")
+    print("critical tail transforms | energy normalization | rigidity reserve | scalar bounds passed")
+
+
 def symbolic_core():
     """Check identities as polynomials after clearing the displayed denominators."""
     k, p, e, A, B, x, y, s, u, v, R = map(Polynomial, "kpeABxysuvR")
@@ -2660,6 +2707,7 @@ def main():
     )
     args = parser.parse_args()
     symbolic_core()
+    tail_kernels()
     spatial_cancellation()
     mixed_determinants()
     cutoff_examples()
